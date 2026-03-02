@@ -12,6 +12,7 @@ import edu.java.leetcode.medium.LongestPalindromicSubString;
 import edu.java.leetcode.medium.StringToInteger;
 
 import java.util.Arrays;
+import java.util.Scanner;
 
 public class Runner implements Runnable{
 
@@ -80,8 +81,77 @@ public class Runner implements Runnable{
 //    ListNode head = new ListNode(1);
 //    PalindromeLinkedList pll = new PalindromeLinkedList();
 //    System.out.println(pll.isPalindrome(head));
-    MaximumDepthOfBinaryTree maximumDepthOfBinaryTree = new MaximumDepthOfBinaryTree();
-    TreeNode root = new TreeNode(3, new TreeNode(9), new TreeNode(20, new TreeNode(15), new TreeNode(7)));
-    System.out.println(maximumDepthOfBinaryTree.maxDepth(root));
+//    MaximumDepthOfBinaryTree maximumDepthOfBinaryTree = new MaximumDepthOfBinaryTree();
+//    TreeNode root = new TreeNode(3, new TreeNode(9), new TreeNode(20, new TreeNode(15), new TreeNode(7)));
+//    System.out.println(maximumDepthOfBinaryTree.maxDepth(root));
+    /*int density, magnesium, radioactivity;
+    std::cout << "Enter density (kg/m^3): ";
+    if (density < 1000 && density > 8000) {
+      std::cout << "Invalid attribute: density";
+      std::cout << std::endl;
+      return 0;
+    }
+    std::cout << "Enter magnetism (units): ";
+    std::cin >> magnesium;
+    if (magnesium < 1 && magnesium > 100) {
+      std::cout << "Invalid attribute: magnesium";
+      return 0;
+    }
+    std::cout << "Enter radioactivity (mSv/h): ";
+    std::cin >> radioactivity;
+    if (radioactivity < 0 && radioactivity > 50) {
+      std::cout << "Invalid attribute: radioactivity";
+      return 0;
+    }
+    if (density > 7000 && magnesium > 80) {
+      std::cout << "Classification: Martian Iron";
+      if (radioactivity > 25) {
+        std::cout << std::endl;
+        std::cout << "Warning: Potentially hazardous meteorite.";
+      }
+    } else if (density < 2500 && magnesium < 20 && radioactivity < 10) {
+      std::cout << "Classification: Volcanic Glass";
+    } else if (density >= 3000 && density <= 4000 && magnesium >= 40 && magnesium <= 60 && radioactivity >= 20 && radioactivity <= 35) {
+      std::cout << "Classification: Prismatite";
+    } else {
+      std::cout << "Classification: Unknown";
+    }
+    std::cout << std::endl;*/
+
+    int density, magnesium, radioactivity;
+    System.out.print("Enter density (kg/m^3): ");
+    density = new Scanner(System.in).nextInt();
+    if (density < 1000 && density > 8000) {
+      System.out.print("Invalid attribute: density");
+      System.out.println();
+      return;
+    }
+    System.out.print("Enter magnetism (units): ");
+    Scanner scanner = new Scanner(System.in);
+    magnesium = scanner.nextInt();
+    if (magnesium < 1 && magnesium > 100) {
+      System.out.print("Invalid attribute: magnesium");
+      return;
+    }
+    System.out.print("Enter radioactivity (mSv/h): ");
+    radioactivity = scanner.nextInt();
+    if (radioactivity < 0 && radioactivity > 50) {
+      System.out.print("Invalid attribute: radioactivity");
+      return;
+    }
+    if (density > 7000 && magnesium > 80) {
+      System.out.print("Classification: Martian Iron");
+      if (radioactivity > 25) {
+        System.out.println();
+        System.out.print("Warning: Potentially hazardous meteorite.");
+      }
+    } else if (density < 2500 && magnesium < 20 && radioactivity < 10) {
+      System.out.print("Classification: Volcanic Glass");
+    } else if (density >= 3000 && density <= 4000 && magnesium >= 40 && magnesium <= 60 && radioactivity >= 20 && radioactivity <= 35) {
+      System.out.print("Classification: Prismatite");
+    } else {
+      System.out.print("Classification: Unknown");
+    }
+    System.out.println();
   }
 }
